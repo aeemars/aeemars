@@ -17,7 +17,6 @@ Software Engineer building production-grade backend systems.
 I design and build backend solutions & systems, with a particular interest in cloud security(IAM) and networking. 
 
 - 🔭 Currently building **Kountly**, a Flutter/Firebase shop management system for Nigerian SMEs
-- ⛓️ Exploring on-chain agent identity and reputation systems (ERC-8004, Arc network)
 - 🛠️ Comfortable across the technologies: Python & Golang
 
 ## Featured Projects
