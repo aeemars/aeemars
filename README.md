@@ -45,5 +45,5 @@ I design and build backend solutions & systems, with a particular interest in cl
 ---
 
 <div align="center">
-<sub>Open to backend, blockchain, and mobile engineering opportunities.</sub>
+<sub>Open to backend, and mobile engineering opportunities.</sub>
 </div>
