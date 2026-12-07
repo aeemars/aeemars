@@ -2,7 +2,7 @@
 
 # Hi, I'm Ayomide 👋
 
-**Backend Engineer**
+**Applied AI & Backend Engineer**
 
 Software Engineer building production-grade backend systems.
 
