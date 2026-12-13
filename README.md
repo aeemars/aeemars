@@ -16,7 +16,6 @@ I design and build backend solutions & systems, with a particular interest in cl
 
 - 🔭 Currently building **Kountly**, a Flutter/Firebase shop management system for Nigerian SMEs
 - 🛠️ Comfortable across the technologies: Python & Golang
-
 ## Featured Projects
 
 | Project | Description | Stack |
@@ -25,6 +24,7 @@ I design and build backend solutions & systems, with a particular interest in cl
 | [**Stock-Sentinel**](https://github.com/aeemars/Stock-Sentinel/tree/fast) | AI-powered stock monitoring platform — portfolio tracking with live Yahoo Finance prices, LLM-driven verdicts (bullish, bearish, take profit, risk alert), and automated daily market-close scans | Python, FastAPI, PostgreSQL, OpenRouter |
 | [**Spatial Watch**](https://github.com/aeemars/spatial-watch/tree/main) | Social virtual cinema for Meta VR and the web — synchronized watch parties over WebSockets, hand-tracked WebXR interactions, and secure guest-session authentication | Go, WebSockets, MongoDB Atlas, WebXR |
 | [**Lifelog-Agente**](https://github.com/aeemars/Lifelog-Agente) | Personal health/productivity coach backend — structured logging with MongoDB Atlas, insight APIs, Vertex AI integration | Python, MongoDB, Vertex AI |
+| [**Strim**](https://github.com/aeemars/Strim/tree/strim) | Real-time financial transaction pipeline — rule-based anomaly detection and an idempotent double-entry ledger with row-level locking, processing NGN transactions in integer minor units | Go, Kafka, Redis, PostgreSQL |
 
 ## Tech Stack
 
