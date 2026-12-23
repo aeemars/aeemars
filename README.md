@@ -20,11 +20,10 @@ Applied AI & Backend Engineer — Python/FastAPI, LLM systems and agents, MCP se
 | Project | Description | Stack |
 |---|---|---|
 | [**Stock Sentinel**](https://github.com/aeemars/Stock-Sentinel) | AI portfolio monitoring — FastAPI + PostgreSQL, OpenRouter LLM verdicts with rule-based fallback, automated market-close scans, pytest-tested | Python, FastAPI, PostgreSQL, OpenRouter |
-| [**Workspace Change Radar**](https://github.com/aeemars/W-C-R) | Read-only Python MCP server for static code analysis — symbol lookup, change impact, related tests, without executing repository code | Python, MCP, static analysis |
+| [**Workspace Change Radar**](https://github.com/aeemars/workspace-change-radar) | Read-only Python MCP server for static code analysis — symbol lookup, change impact, related tests, without executing repository code | Python, MCP, static analysis |
 | [**Strim**](https://github.com/aeemars/Strim) | Go event-streaming backend — Kafka + Redis + PostgreSQL, idempotent ledger, DLQ, e2e and chaos tests | Go, Kafka, Redis, PostgreSQL |
 | [**Spatial Watch**](https://github.com/aeemars/spatial-watch) | Synchronized virtual cinema backend — cookie-authenticated WebSocket hubs, MongoDB, Cloudflare R2 range streaming | Go, WebSockets, MongoDB, Cloudflare R2 |
 | [**LifeLog Agent**](https://github.com/aeemars/Lifelog-Agent) | LLM health coach backend — Flask + Gemini on Vertex AI, structured mood/sleep/exercise logs in MongoDB, Docker on Cloud Run | Python, Flask, Gemini, Vertex AI, MongoDB |
-| [**Harvest-Link**](https://github.com/aeemars/Harvest-Link) | AWS Bedrock agent app — DynamoDB + Next.js frontend with architecture guardrails | AWS Bedrock, DynamoDB, Next.js, TypeScript |
 
 ## Tech Stack
 
