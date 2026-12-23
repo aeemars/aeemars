@@ -14,7 +14,6 @@
 
 Applied AI & Backend Engineer — Python/FastAPI, LLM systems and agents, MCP servers. I build backend products that integrate AI models with structured outputs, fallback logic, testing, and security controls.
 
-Based in Nigeria. 
 
 ## Featured Projects
 
